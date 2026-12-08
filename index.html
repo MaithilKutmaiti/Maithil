@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4a1025">
+<meta name="description" content="मैथिल कुटमैती — मैथिल परिवारों के लिए आधुनिक विवाह परिचय मंच।">
+<title>मैथिल कुटमैती | प्रयास हमर, कुटमैती अहाँक।</title>
+<style>
+:root{--wine:#4a1025;--wine2:#641a36;--gold:#bd914c;--gold-light:#e5cb98;--cream:#fbf8f1;--paper:#fffefa;--ink:#282126;--muted:#746b6d;--line:#e9e0d3;--green:#35634e;--shadow:0 18px 50px rgba(56,20,35,.09);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;line-height:1.6}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.announcement{background:var(--wine);color:#f8edda;text-align:center;padding:7px 12px;font-size:12px;letter-spacing:.25px}.header{position:sticky;top:0;z-index:30;background:rgba(255,254,250,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1240px;margin:auto;min-height:78px;padding:10px 24px;display:flex;align-items:center;gap:25px}.brand{display:flex;align-items:center;gap:11px;min-width:235px}.logo{width:47px;height:47px;border-radius:50%;display:grid;place-items:center;background:var(--wine);border:2px solid var(--gold);color:var(--gold-light);font-size:23px;box-shadow:0 4px 12px #4a102522;overflow:hidden;flex:0 0 47px}.logo img{width:100%;height:100%;object-fit:cover}.brand-name{font-family:Georgia,serif;font-weight:800;color:var(--wine);font-size:19px;line-height:1.15}.tagline{font-size:10px;color:var(--muted);letter-spacing:.3px}.navlinks{display:flex;align-items:center;justify-content:center;gap:3px;flex:1}.navlinks button{border:0;background:transparent;color:#51464a;padding:9px 10px;border-radius:9px;font-size:12px;font-weight:850;white-space:nowrap;letter-spacing:.1px}.navlinks button:hover,.navlinks button.active{background:#f2e9dc;color:var(--wine);font-weight:900}.nav-actions{display:flex;align-items:center;gap:9px}.menu-toggle{display:none;border:1px solid var(--line);background:white;color:var(--wine);border-radius:10px;padding:9px 12px;font-size:19px}.btn{border:1px solid var(--wine);background:var(--wine);color:white;border-radius:10px;padding:11px 17px;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}.btn:hover{background:var(--wine2);transform:translateY(-1px)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#2b1d12}.btn.light{background:transparent;border-color:#e7d1a8;color:white}.btn.outline{background:transparent;color:var(--wine)}.btn.sm{padding:8px 12px;font-size:12px}.page{display:none;animation:appear .25s ease}.page.active{display:block}@keyframes appear{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}main{max-width:1240px;margin:auto;padding:25px 24px 75px}.hero{position:relative;overflow:hidden;min-height:480px;border-radius:25px;background:linear-gradient(100deg,rgba(45,8,25,.94),rgba(74,16,37,.83) 54%,rgba(74,16,37,.2)),url('wedding-couple.png') center/cover;display:flex;align-items:center;padding:60px;color:#fff8eb;box-shadow:var(--shadow)}.hero:before{content:"";position:absolute;inset:13px;border:1px solid rgba(229,203,152,.55);border-radius:17px;pointer-events:none}.hero:after{content:"";position:absolute;right:4%;top:8%;width:310px;height:310px;border:1px solid #e5cb9855;border-radius:50%;box-shadow:0 0 0 22px #e5cb9810,0 0 0 44px #e5cb980a;pointer-events:none}.hero-content{position:relative;z-index:2;max-width:650px}.eyebrow{color:var(--gold-light);font-size:11px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}.hero h1{font-family:Georgia,"Noto Serif Devanagari",serif;font-size:clamp(36px,5.3vw,61px);line-height:1.16;margin:15px 0 14px;letter-spacing:-1px}.hero p{color:#f0e2d8;font-size:16px;max-width:570px;margin:0}.hero-buttons{display:flex;gap:11px;flex-wrap:wrap;margin-top:27px}.hero-foot{margin-top:19px;color:#e9d7c3;font-size:12px}.hero-label{display:inline-flex;align-items:center;gap:8px;border:1px solid #e5cb9870;background:#ffffff0b;border-radius:30px;padding:7px 12px;color:#f5dfb6;font-size:11px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 42px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:18px 20px;box-shadow:0 5px 18px #32132308}.stat strong{display:block;color:var(--wine);font-size:25px;line-height:1.2}.stat span{color:var(--muted);font-size:11px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:38px 0 17px}.section-head h2{margin:0;color:var(--wine);font-family:Georgia,"Noto Serif Devanagari",serif;font-size:27px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.kicker{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 7px 22px #32132307}.feature-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:13px;background:#f3eadb;color:var(--wine);font-size:22px}.card h3{color:var(--wine);font-size:16px;margin:13px 0 5px}.card p{color:var(--muted);font-size:12px;margin:0}.feature-card{transition:.2s}.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.split-banner{background:var(--wine);color:#fff5e4;border-radius:20px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin:38px 0}.split-banner h3{font-family:Georgia,serif;font-size:23px;margin:0 0 5px}.split-banner p{color:#e6d4c7;font-size:12px;margin:0}.badge{display:inline-flex;align-items:center;background:#f1e8d9;color:#75582b;border-radius:30px;padding:4px 9px;font-size:10px;font-weight:800}.filterbar{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:11px;background:#f2ece2;padding:17px;border:1px solid var(--line);border-radius:16px;margin:18px 0}.field label{display:block;color:#5c5053;font-size:11px;font-weight:750;margin:0 0 6px}.field input,.field select,.field textarea{width:100%;border:1px solid #ded4c7;border-radius:9px;background:white;padding:10px 11px;color:var(--ink);outline:none;font-size:13px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #bd914c20}.field textarea{min-height:90px;resize:vertical}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.full{grid-column:1/-1}.hint{color:var(--muted);font-size:10px;margin-top:5px}.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.notice{padding:13px 16px;background:#f7f0e2;border:1px solid #ead9b9;border-left:4px solid var(--gold);border-radius:10px;color:#6b5736;font-size:12px;margin:17px 0}.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.profile{overflow:hidden;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 22px #32132308}.profile-cover{height:130px;background:linear-gradient(135deg,#421024,#8a4059);display:grid;place-items:center;color:#eed7a6;font-size:48px;position:relative}.profile-cover small{position:absolute;top:11px;right:11px;background:#f7f1e6;color:var(--green);padding:4px 8px;border-radius:20px;font-size:9px;font-weight:800}.profile-body{padding:16px}.profile-body h3{color:var(--wine);margin:0;font-size:17px}.profile-sub{color:var(--muted);font-size:11px;margin:3px 0 13px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11px}.facts span{color:var(--muted)}.profile-actions{display:flex;gap:7px;margin-top:14px}.profile-actions button{flex:1}.empty{padding:32px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px}.plan{position:relative}.plan.featured{border:2px solid var(--gold);box-shadow:var(--shadow)}.price{font-size:29px;font-weight:850;color:var(--wine);margin:10px 0}.price small{font-size:11px;color:var(--muted);font-weight:500}.plan ul{padding-left:18px;color:#62575a;font-size:12px}.plan li{margin:8px 0}.step{display:flex;gap:13px;align-items:flex-start}.step-num{width:33px;height:33px;flex:0 0 33px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:white;font-weight:800}.step h3{margin:0 0 3px}.step p{margin:0}.clean-list{list-style:none;padding:0;margin:0}.clean-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.footer{background:#35101f;color:#f5e9d8;padding:42px 24px 20px}.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.footer h3{color:var(--gold-light);margin:0 0 12px;font-family:Georgia,serif}.footer p,.footer a{font-size:12px;color:#ddcfc3}.footer a{display:block;margin:7px 0}.copyright{max-width:1240px;margin:25px auto 0;padding-top:15px;border-top:1px solid #ffffff26;color:#cdb9ad;font-size:10px}.modal{display:none;position:fixed;inset:0;z-index:60;background:#1c0c14aa;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-box{background:var(--paper);width:min(500px,100%);max-height:86vh;overflow:auto;border-radius:18px;padding:23px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.modal-head h3{margin:0;color:var(--wine)}.close{border:0;border-radius:8px;background:#f1e8dc;padding:6px 10px;color:var(--wine)}.toast{position:fixed;z-index:90;bottom:20px;left:50%;transform:translateX(-50%);background:#2d2026;color:white;padding:11px 17px;border-radius:10px;display:none;font-size:12px;box-shadow:var(--shadow)}.toast.show{display:block}.table-wrap{overflow:auto}.admin-table{width:100%;border-collapse:collapse;font-size:12px}.admin-table th,.admin-table td{padding:10px;border-bottom:1px solid var(--line);text-align:left}.admin-table th{color:var(--wine)}.mobile-only{display:none}
+@media(max-width:1080px){.nav{gap:12px}.brand{min-width:205px}.navlinks button{padding:8px 7px;font-size:11px}.navlinks{gap:0}.nav-actions .btn{display:none}}
+@media(max-width:850px){.nav{justify-content:space-between}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:76px;left:12px;right:12px;background:#fffefa;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow);grid-template-columns:repeat(2,1fr)}.navlinks.open{display:grid}.navlinks button{text-align:left;font-size:12px;padding:11px}.grid3,.profile-grid{grid-template-columns:repeat(2,1fr)}.filterbar{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){main{padding:15px 13px 50px}.nav{padding:10px 14px;min-height:68px}.brand{min-width:0}.brand-name{font-size:16px}.logo{width:41px;height:41px}.tagline{font-size:9px}.navlinks{top:67px}.hero{min-height:455px;padding:34px 25px;background-position:60% center}.hero h1{font-size:37px}.hero p{font-size:13px}.hero:after{width:190px;height:190px;right:-35px;top:10%}.stats{gap:9px}.stat{padding:14px}.stat strong{font-size:21px}.section-head{align-items:flex-start;flex-direction:column}.section-head h2{font-size:24px}.grid3,.grid2,.profile-grid,.form-grid,.footer-inner{grid-template-columns:1fr}.full{grid-column:auto}.filterbar{grid-template-columns:1fr 1fr;padding:12px}.split-banner{align-items:flex-start;flex-direction:column;padding:22px}.card,.panel{padding:18px}.profile-actions .btn{padding:8px 9px}.footer{padding:32px 18px 18px}}
+@media print{.announcement,.header,.footer,.no-print{display:none!important}body{background:white}main{padding:0;max-width:100%}.page{display:none!important}#page-maker{display:block!important}.print-preview{border:0!important;box-shadow:none!important}}
+</style>
+</head>
+<body>
+<div class="announcement">मैथिल समाजक परिचय, विश्वास आ अपनत्वक एकटा साझा मंच</div>
+<header class="header">
+<nav class="nav">
+<a class="brand" href="#" onclick="go('home');return false"><span class="logo"><img src="logo.png" alt="मैथिल कुटमैती लोगो"></span><span><span class="brand-name">मैथिल कुटमैती</span><br><span class="tagline">प्रयास हमर, कुटमैती अहाँक।</span></span></a>
+<div class="navlinks" id="navlinks">
+<button class="active" data-page="home">होम</button>
+<button data-page="search">वर-वधू खोजें</button>
+<button data-page="submit">बायोडाटा भेजें</button>
+<button data-page="favorites">पसंदीदा</button>
+<button data-page="membership">सदस्यता</button>
+<button data-page="maker">बायोडाटा मेकर</button>
+<button data-page="about">हमारे बारे में</button>
+<button data-page="contact">संपर्क</button>
+</div>
+<div class="nav-actions"><select id="languageSelect" aria-label="Select language" title="Language" style="border:1px solid var(--line);background:#fffefa;color:var(--wine);border-radius:9px;padding:9px 8px;font-size:12px;font-weight:700"><option value="hi">हिन्दी</option><option value="mai">मैथिली</option><option value="en">English</option></select><button class="menu-toggle" onclick="toggleMenu()" aria-label="मेनू खोलें">☰</button></div>
+</nav>
+</header>
+<main>
+<section class="page active" id="page-home">
+<div class="hero"><div class="hero-content">
+<span class="hero-label">✦ मैथिल विवाह परिचय मंच</span>
+<h1>रिश्तों की शुरुआत,<br>अपने समाज के संग।</h1>
+<p>मैथिल परिवारों के लिए एक सहज और सम्मानजनक मंच—जहाँ विवाह परिचय, पारिवारिक सहभागिता और परंपरा का सम्मान एक साथ मिले।</p>
+<div class="hero-buttons"><button class="btn gold" onclick="go('search')">उपयुक्त परिचय खोजें&nbsp; →</button><button class="btn light" onclick="go('submit')">बायोडाटा भेजें</button></div>
+<div class="hero-foot">प्रयास हमर, कुटमैती अहाँक।</div>
+</div></div>
+<div class="stats"><div class="stat"><strong>मैथिल</strong><span>समाज-केंद्रित परिचय मंच</span></div><div class="stat"><strong>3 भाषाएँ</strong><span>हिन्दी · मैथिली · English</span></div><div class="stat"><strong>सहमति</strong><span>निजता को प्राथमिकता</span></div><div class="stat"><strong>एक मंच</strong><span>परिवार की सहभागिता</span></div></div>
+<div class="section-head"><div><div class="kicker">हमारी सुविधाएँ</div><h2>विवाह परिचय का एक व्यवस्थित अनुभव</h2><p>परिचय से परिवार की सहभागिता तक, हर जरूरी सुविधा एक जगह।</p></div><span class="badge">मैथिल कुटमैती</span></div>
+<div class="grid3">
+<div class="card feature-card"><div class="feature-icon">⌕</div><h3>वर-वधू खोज</h3><p>गोत्र, आयु और वैवाहिक स्थिति के आधार पर उपलब्ध परिचय छाँटें।</p></div>
+<div class="card feature-card"><div class="feature-icon">✓</div><h3>प्रोफाइल समीक्षा</h3><p>एडमिन समीक्षा और सत्यापन स्थिति दिखाने की व्यवस्था।</p></div>
+<div class="card feature-card"><div class="feature-icon">▤</div><h3>PDF बायोडाटा मेकर</h3><p>साफ-सुथरा विवाह परिचय तैयार कर प्रिंट या PDF में सेव करें।</p></div>
+<div class="card feature-card"><div class="feature-icon">♙</div><h3>निजता नियंत्रण</h3><p>फोटो और मोबाइल जैसी निजी जानकारी साझा करने से पहले अनुमति।</p></div>
+</div>
+<div class="split-banner"><div><h3>अपने परिवार का परिचय साझा करें</h3><p>सही जानकारी और सहमति के साथ बायोडाटा जमा करें।</p></div><button class="btn gold" onclick="go('submit')">बायोडाटा फॉर्म खोलें →</button></div>
+<div class="section-head"><div><div class="kicker">आसान प्रक्रिया</div><h2>कैसे काम करेगा मंच?</h2></div></div>
+<div class="grid2">
+<div class="card step"><span class="step-num">1</span><div><h3>परिचय तैयार करें</h3><p>अपना या परिवार के सदस्य का बायोडाटा जमा करें।</p></div></div>
+<div class="card step"><span class="step-num">2</span><div><h3>समीक्षा एवं सत्यापन</h3><p>प्रस्तुत विवरण की एडमिन द्वारा जाँच की जाएगी।</p></div></div>
+<div class="card step"><span class="step-num">3</span><div><h3>उपयुक्त परिचय खोजें</h3><p>उपलब्ध फिल्टर और पारिवारिक विवरण से परिचय देखें।</p></div></div>
+<div class="card step"><span class="step-num">4</span><div><h3>रुचि एवं संपर्क</h3><p>रुचि अनुरोध और संपर्क साझा करने के लिए सहमति जरूरी होगी।</p></div></div>
+</div>
+<div class="notice">सूचना: यह संस्करण वेबसाइट का फ्रंटएंड है। वास्तविक ऑनलाइन अकाउंट, डेटाबेस, सुरक्षित फोटो/मोबाइल एक्सेस, भुगतान और एडमिन अनुमतियाँ Supabase बैकएंड जुड़ने के बाद सक्रिय होंगी।</div>
+</section>
+
+<section class="page" id="page-search">
+<div class="section-head"><div><div class="kicker">परिचय निर्देशिका</div><h2>वर-वधू खोजें</h2><p>अपनी प्राथमिकताओं के अनुसार उपलब्ध प्रोफाइल छाँटें।</p></div><span class="badge">खोज सुविधा</span></div>
+<div class="filterbar">
+<div class="field"><label>गोत्र</label><select id="fGotra"><option value="">सभी गोत्र</option><option>भारद्वाज</option><option>काश्यप</option><option>शांडिल्य</option><option>वत्स</option><option>गौतम</option><option>सवर्ण</option><option>पराशर</option><option>गार्ग</option><option>कौशिक</option><option>उपमन्यु</option><option>अन्य</option></select></div>
+<div class="field"><label>न्यूनतम आयु</label><select id="fMin"><option value="">कोई भी</option></select></div>
+<div class="field"><label>अधिकतम आयु</label><select id="fMax"><option value="">कोई भी</option></select></div>
+<div class="field"><label>वैवाहिक स्थिति</label><select id="fStatus"><option value="">सभी</option><option>अविवाहित</option><option>विधुर</option><option>तलाकशुदा</option></select></div>
+<button class="btn" onclick="filterProfiles()">खोजें</button>
+</div>
+<div class="notice">नीचे दिए गए नमूना कार्ड केवल डिजाइन पूर्वावलोकन हैं, वास्तविक सदस्य प्रोफाइल नहीं।</div>
+<div class="profile-grid" id="profileGrid"></div>
+</section>
+
+<section class="page" id="page-submit">
+<div class="section-head"><div><div class="kicker">अपना परिचय साझा करें</div><h2>बायोडाटा भेजें</h2><p>अपने या परिवार के सदस्य का विवाह परिचय दर्ज करें।</p></div><span class="badge">प्रोफाइल फॉर्म</span></div>
+<div class="panel"><form id="bioForm"><div class="form-grid">
+<div class="field"><label>परिचय किसका है? *</label><select required name="gender"><option value="">चुनें</option><option>वर</option><option>वधू</option></select></div>
+<div class="field"><label>पूरा नाम *</label><input required name="name" placeholder="नाम लिखें"></div>
+<div class="field"><label>जन्म तिथि *</label><input required name="dob" type="date"></div>
+<div class="field"><label>वैवाहिक स्थिति *</label><select required name="status"><option value="">चुनें</option><option>अविवाहित</option><option>विधुर</option><option>तलाकशुदा</option></select></div>
+<div class="field"><label>जाति / समुदाय</label><input name="community" value="मैथिल"></div>
+<div class="field"><label>गोत्र *</label><select required name="gotra"><option value="">चुनें</option><option>भारद्वाज</option><option>काश्यप</option><option>शांडिल्य</option><option>वत्स</option><option>गौतम</option><option>सवर्ण</option><option>पराशर</option><option>गार्ग</option><option>कौशिक</option><option>उपमन्यु</option><option>अन्य</option></select></div>
+<div class="field"><label>मूल</label><input name="mul" placeholder="मूल"></div>
+<div class="field"><label>अधिकार</label><input name="adhikar" placeholder="अधिकार"></div>
+<div class="field"><label>शिक्षा</label><input name="education" placeholder="शैक्षणिक योग्यता"></div>
+<div class="field"><label>पेशा</label><input name="profession" placeholder="कार्य / व्यवसाय"></div>
+<div class="field"><label>जिला *</label><input required name="district" placeholder="जिला"></div>
+<div class="field"><label>राज्य</label><input name="state" value="बिहार"></div>
+<div class="field"><label>पिता / अभिभावक का नाम</label><input name="guardian" placeholder="अभिभावक का नाम"></div>
+<div class="field"><label>परिवार का परिचय</label><input name="family" placeholder="संक्षिप्त विवरण"></div>
+<div class="field"><label>फोटो (वैकल्पिक)</label><input name="photo" type="file" accept="image/*"><div class="hint">ऑनलाइन फोटो स्टोरेज बैकएंड कनेक्शन के बाद सक्रिय होगा।</div></div>
+<div class="field"><label>संपर्क मोबाइल *</label><input required name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर"><div class="hint">डेमो में यह नंबर ऑनलाइन सेव नहीं होता।</div></div>
+<div class="field full"><label>अन्य जानकारी</label><textarea name="notes" placeholder="अन्य आवश्यक जानकारी"></textarea></div>
+<div class="field full"><label><input type="checkbox" required style="width:auto"> मैं पुष्टि करता/करती हूँ कि जानकारी सही है और संबंधित व्यक्ति/परिवार की सहमति से जमा की जा रही है।</label></div>
+</div><div class="form-actions"><button class="btn" type="submit">बायोडाटा जमा करें</button><button class="btn outline" type="reset">फॉर्म साफ करें</button></div></form></div>
+<div class="notice">अभी यह फॉर्म इसी ब्राउज़र में डेमो के रूप में काम करता है। सबमिशन ऑनलाइन डेटाबेस या एडमिन तक नहीं जाता; Supabase जोड़ने पर वास्तविक जमा सुविधा बनेगी।</div>
+</section>
+
+<section class="page" id="page-favorites">
+<div class="section-head"><div><div class="kicker">आपकी चुनी हुई प्रोफाइल</div><h2>पसंदीदा परिचय</h2><p>इस डिवाइस पर पसंद किए गए नमूना परिचय।</p></div></div>
+<div class="profile-grid" id="favoriteGrid"></div>
+</section>
+
+<section class="page" id="page-membership">
+<div class="section-head"><div><div class="kicker">सदस्यता</div><h2>अपनी जरूरत के अनुसार जुड़ें</h2><p>शुरुआत में शुल्क और सदस्यता नियमों की घोषणा बाद में की जाएगी।</p></div><span class="badge">शुल्क अभी घोषित नहीं</span></div>
+<div class="grid3">
+<div class="card plan"><span class="badge">प्रारंभिक सुविधा</span><h3>मूल परिचय</h3><div class="price">निःशुल्क</div><ul><li>सार्वजनिक परिचय विवरण देखना</li><li>बायोडाटा जमा करने का अनुरोध</li><li>बुनियादी खोज फिल्टर</li><li>एडमिन समीक्षा</li></ul><button class="btn outline" onclick="toast('वास्तविक सदस्यता बैकएंड जुड़ने के बाद सक्रिय होगी।')">जानकारी लें</button></div>
+<div class="card plan featured"><span class="badge">आगामी सुविधा</span><h3>परिवार सदस्यता</h3><div class="price">शीघ्र घोषित</div><ul><li>परिवार के सदस्य जोड़ना</li><li>साझा पसंदीदा सूची</li><li>रुचि अनुरोध</li><li>अनुमति आधारित निजी जानकारी</li></ul><button class="btn" onclick="toast('योजना और शुल्क बाद में घोषित होंगे।')">जल्द उपलब्ध</button></div>
+<div class="card plan"><span class="badge">आगामी सुविधा</span><h3>विशेष सहायता</h3><div class="price">शीघ्र घोषित</div><ul><li>विस्तृत परिचय सहायता</li><li>परिवार की पसंद प्रबंधन</li><li>संपर्क अनुरोध प्रबंधन</li><li>सहायता अनुरोध</li></ul><button class="btn outline" onclick="toast('यह सुविधा अगले चरण में उपलब्ध होगी।')">जल्द उपलब्ध</button></div>
+</div><div class="notice">अभी कोई भुगतान न करें। वास्तविक शुल्क, अवधि, नियम और रिफंड नीति तय होने के बाद ही भुगतान सुविधा जोड़ी जाएगी।</div>
+</section>
+
+<section class="page" id="page-maker">
+<div class="section-head"><div><div class="kicker">निःशुल्क टूल</div><h2>विवाह बायोडाटा मेकर</h2><p>अपना परिचय भरें और प्रिंट / PDF के रूप में सेव करें।</p></div><span class="badge">PDF / Print</span></div>
+<div class="panel"><form id="makerForm"><div class="form-grid">
+<div class="field"><label>नाम *</label><input name="mname" required placeholder="पूरा नाम"></div><div class="field"><label>परिचय</label><select name="mgender"><option>वर</option><option>वधू</option></select></div>
+<div class="field"><label>जन्म तिथि</label><input name="mdob" type="date"></div><div class="field"><label>गोत्र</label><input name="mgotra"></div>
+<div class="field"><label>मूल</label><input name="mmul"></div><div class="field"><label>अधिकार</label><input name="madhikar"></div>
+<div class="field"><label>शिक्षा</label><input name="medu"></div><div class="field"><label>पेशा</label><input name="mjob"></div>
+<div class="field"><label>जिला</label><input name="mdistrict"></div><div class="field"><label>परिवार</label><input name="mfamily"></div>
+<div class="field full"><label>अन्य विवरण</label><textarea name="mother"></textarea></div>
+</div><div class="form-actions no-print"><button class="btn" type="submit">बायोडाटा तैयार करें</button><button class="btn outline" type="reset">रीसेट</button></div></form></div>
+<div class="panel" id="printPreview" style="display:none;margin-top:18px"></div>
+</section>
+
+<section class="page" id="page-about">
+<div class="section-head"><div><div class="kicker">हमारी पहचान</div><h2>हमारे बारे में</h2><p>मैथिल समाज के लिए परिचय और सहभागिता का साझा प्रयास।</p></div></div>
+<div class="panel"><h2 style="color:var(--wine);font-family:Georgia,serif">मैथिल कुटमैती</h2><h3 style="color:var(--gold)">प्रयास हमर, कुटमैती अहाँक।</h3><p>मैथिल कुटमैती का उद्देश्य मैथिल परिवारों को विवाह योग्य वर-वधू के परिचय के लिए एक व्यवस्थित डिजिटल मंच उपलब्ध कराना है। हमारा प्रयास है कि परिचय प्रक्रिया सरल, सम्मानजनक और पारदर्शी हो तथा हर व्यक्ति की निजता और सहमति का ध्यान रखा जाए।</p><p>यह मंच पारंपरिक पारिवारिक जानकारी—जैसे गोत्र, मूल और अधिकार—के साथ आधुनिक डिजिटल सुविधाओं को जोड़ने की दिशा में बनाया जा रहा है। इन जानकारियों का उपयोग परिवार स्वयं जाँच-पड़ताल और परामर्श के साथ करें।</p></div>
+<div class="grid2" style="margin-top:16px"><div class="card"><h3>हमारे सिद्धांत</h3><ul class="clean-list"><li>सम्मान और सहमति</li><li>सही जानकारी और पारदर्शिता</li><li>निजता और सुरक्षित संपर्क</li><li>दहेज-मुक्त विवाह को प्रोत्साहन</li></ul></div><div class="card"><h3>महत्वपूर्ण सूचना</h3><p>प्रोफाइल की जानकारी उपयोगकर्ताओं द्वारा दी जाएगी। किसी भी रिश्ते को अंतिम रूप देने से पहले परिवार स्वतंत्र रूप से सभी विवरणों का सत्यापन करें।</p></div></div>
+</section>
+
+<section class="page" id="page-contact">
+<div class="section-head"><div><div class="kicker">हमसे संपर्क करें</div><h2>संपर्क एवं सहायता</h2><p>सुझाव, सहायता या मंच से जुड़ने के लिए संदेश भेजें।</p></div></div>
+<div class="grid2">
+<div class="card"><h3>सोशल मीडिया पर जुड़ें</h3><p>मैथिल कुटमैती की गतिविधियों और अपडेट से जुड़े रहें।</p><div style="display:grid;gap:10px;margin-top:18px"><a class="btn outline" href="https://www.facebook.com/profile.php?id=61588338102063" target="_blank" rel="noopener">Facebook Page ↗</a><a class="btn outline" href="https://www.instagram.com/mithilanchalvivahmanch" target="_blank" rel="noopener">Instagram ↗</a><a class="btn outline" href="https://chat.whatsapp.com/B9kHPKb0JnbC1wtehjNXVl?s=cl&p=a&iam=2" target="_blank" rel="noopener">WhatsApp समूह ↗</a></div></div>
+<div class="card"><h3>संदेश लिखें</h3><form id="contactForm"><div class="field"><label>आपका नाम</label><input required name="cname"></div><div class="field" style="margin-top:12px"><label>ईमेल / मोबाइल</label><input required name="ccontact"></div><div class="field" style="margin-top:12px"><label>संदेश</label><textarea required name="cmessage"></textarea></div><button class="btn" style="margin-top:14px">संदेश तैयार करें</button></form><p class="hint">यह डेमो संदेश आपके डिवाइस पर ही रहेगा; ऑनलाइन भेजने की सुविधा बैकएंड के बाद।</p></div>
+</div>
+</section>
+
+<section class="page" id="page-admin">
+<div class="section-head"><div><div class="kicker">प्रबंधन</div><h2>एडमिन डैशबोर्ड</h2><p>इस ब्राउज़र में जमा डेमो बायोडाटा की सूची।</p></div><span class="badge">स्थानीय डेमो</span></div>
+<div class="stats"><div class="stat"><strong id="adminCount">0</strong><span>डेमो सबमिशन</span></div><div class="stat"><strong>—</strong><span>ऑनलाइन सत्यापन</span></div><div class="stat"><strong>—</strong><span>सक्रिय सदस्यता</span></div><div class="stat"><strong>—</strong><span>रिपोर्ट</span></div></div>
+<div class="panel"><h3 style="color:var(--wine)">जमा किए गए डेमो परिचय</h3><div id="adminList" class="empty">अभी कोई डेमो सबमिशन नहीं।</div></div>
+<div class="notice">यह सुरक्षित एडमिन पैनल नहीं है। वास्तविक एडमिन लॉगिन, भूमिकाएँ और अनुमति-आधारित नियंत्रण सर्वर-साइड सुरक्षा के साथ लागू होंगे।</div>
+</section>
+</main>
+<footer class="footer"><div class="footer-inner">
+<div><h3>मैथिल कुटमैती</h3><p>प्रयास हमर, कुटमैती अहाँक।<br>मैथिल परिवारों के लिए परिचय, विश्वास और अपनत्व का साझा प्रयास।</p></div>
+<div><h3>त्वरित लिंक</h3><a href="#" onclick="go('search');return false">वर-वधू खोजें</a><a href="#" onclick="go('submit');return false">बायोडाटा भेजें</a><a href="#" onclick="go('membership');return false">सदस्यता</a><a href="#" onclick="go('maker');return false">बायोडाटा मेकर</a></div>
+<div><h3>हमसे जुड़ें</h3><a href="https://www.facebook.com/profile.php?id=61588338102063" target="_blank">Facebook</a><a href="https://www.instagram.com/mithilanchalvivahmanch" target="_blank">Instagram</a><a href="https://chat.whatsapp.com/B9kHPKb0JnbC1wtehjNXVl?s=cl&p=a&iam=2" target="_blank">WhatsApp समूह</a><a href="#" onclick="go('contact');return false">संपर्क करें</a></div>
+</div><div class="copyright">© <span id="year"></span> मैथिल कुटमैती। सर्वाधिकार सुरक्षित। &nbsp; | &nbsp; परिचय और निजता—दोनों का सम्मान।</div></footer>
+<div class="modal" id="profileModal"><div class="modal-box"><div class="modal-head"><h3 id="modalTitle">प्रोफाइल विवरण</h3><button class="close" onclick="closeModal()">✕</button></div><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const profiles=[
+{id:1,name:"उदाहरण परिचय – 01",gender:"वर",age:29,gotra:"भारद्वाज",status:"अविवाहित",education:"M.Tech",job:"इंजीनियर",district:"दरभंगा",verified:false},
+{id:2,name:"उदाहरण परिचय – 02",gender:"वधू",age:26,gotra:"काश्यप",status:"अविवाहित",education:"M.Sc.",job:"शिक्षिका",district:"मधुबनी",verified:false},
+{id:3,name:"उदाहरण परिचय – 03",gender:"वर",age:31,gotra:"शांडिल्य",status:"अविवाहित",education:"MBA",job:"प्रबंधक",district:"पटना",verified:false}
+];
+let submissions=JSON.parse(localStorage.getItem("mk_demo_submissions")||"[]");
+let favorites=JSON.parse(localStorage.getItem("mk_favorites")||"[]");
+function go(page){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));const target=document.getElementById("page-"+page);if(target)target.classList.add("active");document.querySelectorAll(".navlinks button").forEach(b=>b.classList.toggle("active",b.dataset.page===page));document.getElementById("navlinks").classList.remove("open");window.scrollTo({top:0,behavior:"smooth"});if(page==="favorites")renderFavorites();if(page==="admin")renderAdmin()}
+document.querySelectorAll(".navlinks button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+function toggleMenu(){document.getElementById("navlinks").classList.toggle("open")}
+function toast(message){const t=document.getElementById("toast");t.textContent=message;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600)}
+function openModal(id){document.getElementById(id).classList.add("show")}
+function closeModal(){document.getElementById("profileModal").classList.remove("show")}
+function ageFromDob(d){if(!d)return "";const b=new Date(d),n=new Date();let a=n.getFullYear()-b.getFullYear();if(n.getMonth()<b.getMonth()||(n.getMonth()===b.getMonth()&&n.getDate()<b.getDate()))a--;return a}
+function profileCard(p){const fav=favorites.includes(p.id);return `<article class="profile"><div class="profile-cover">${p.gender==="वर"?"♙":"♧"}<small>नमूना प्रोफाइल</small></div><div class="profile-body"><h3>${p.name}</h3><div class="profile-sub">${p.gender} · ${p.age} वर्ष · ${p.district}</div><div class="facts"><div><span>गोत्र</span><br><b>${p.gotra}</b></div><div><span>शिक्षा</span><br><b>${p.education}</b></div><div><span>पेशा</span><br><b>${p.job}</b></div><div><span>स्थिति</span><br><b>${p.status}</b></div></div><div class="profile-actions"><button class="btn sm outline" onclick="showProfile(${p.id})">विवरण</button><button class="btn sm ${fav?"gold":"outline"}" onclick="toggleFavorite(${p.id})">${fav?"♥ सहेजा":"♡ पसंद"}</button></div></div></article>`}
+function renderProfiles(list=profiles){document.getElementById("profileGrid").innerHTML=list.length?list.map(profileCard).join(""):'<div class="empty" style="grid-column:1/-1">आपके फिल्टर के अनुसार कोई नमूना परिचय नहीं मिला।</div>'}
+function filterProfiles(){const g=document.getElementById("fGotra").value,min=Number(document.getElementById("fMin").value||0),max=Number(document.getElementById("fMax").value||100),s=document.getElementById("fStatus").value;renderProfiles(profiles.filter(p=>(!g||p.gotra===g)&&p.age>=min&&p.age<=max&&(!s||p.status===s)))}
+function showProfile(id){const p=profiles.find(x=>x.id===id);document.getElementById("modalTitle").textContent=p.name;document.getElementById("modalContent").innerHTML=`<p><b>${p.gender}</b> · ${p.age} वर्ष · ${p.district}</p><p>गोत्र: ${p.gotra}<br>शिक्षा: ${p.education}<br>पेशा: ${p.job}<br>वैवाहिक स्थिति: ${p.status}</p><div class="notice">यह केवल डेमो प्रोफाइल है। कोई वास्तविक संपर्क जानकारी उपलब्ध नहीं है।</div>`;openModal("profileModal")}
+function toggleFavorite(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem("mk_favorites",JSON.stringify(favorites));renderProfiles();renderFavorites();toast("पसंदीदा सूची अपडेट हुई।")}
+function renderFavorites(){const list=profiles.filter(p=>favorites.includes(p.id));document.getElementById("favoriteGrid").innerHTML=list.length?list.map(profileCard).join(""):'<div class="empty" style="grid-column:1/-1">अभी कोई परिचय पसंदीदा सूची में नहीं है। वर-वधू खोजें पेज से ♡ चुनें।</div>'}
+document.getElementById("bioForm").addEventListener("submit",e=>{e.preventDefault();const fd=new FormData(e.target),obj={};fd.forEach((v,k)=>{if(k!=="photo")obj[k]=v});obj.age=ageFromDob(obj.dob);obj.created=new Date().toLocaleString("hi-IN");submissions.push(obj);localStorage.setItem("mk_demo_submissions",JSON.stringify(submissions));e.target.reset();renderAdmin();toast("डेमो बायोडाटा इस ब्राउज़र में सुरक्षित हुआ।");});
+function renderAdmin(){document.getElementById("adminCount").textContent=submissions.length;const el=document.getElementById("adminList");if(!submissions.length){el.className="empty";el.textContent="अभी कोई डेमो सबमिशन नहीं।";return}el.className="table-wrap";el.innerHTML=`<table class="admin-table"><thead><tr><th>नाम</th><th>परिचय</th><th>आयु</th><th>गोत्र</th><th>जिला</th><th>जमा समय</th></tr></thead><tbody>${submissions.map(x=>`<tr><td>${x.name||""}</td><td>${x.gender||""}</td><td>${x.age||""}</td><td>${x.gotra||""}</td><td>${x.district||""}</td><td>${x.created||""}</td></tr>`).join("")}</tbody></table>`}
+document.getElementById("makerForm").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target),labels={mname:"नाम",mgender:"परिचय",mdob:"जन्म तिथि",mgotra:"गोत्र",mmul:"मूल",madhikar:"अधिकार",medu:"शिक्षा",mjob:"पेशा",mdistrict:"जिला",mfamily:"परिवार",mother:"अन्य विवरण"};let rows="";for(const [k,label] of Object.entries(labels)){const v=d.get(k);if(v)rows+=`<tr><td style="padding:9px;border-bottom:1px solid #e9e0d3;color:#746b6d;width:34%">${label}</td><td style="padding:9px;border-bottom:1px solid #e9e0d3">${String(v).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}</td></tr>`}document.getElementById("printPreview").style.display="block";document.getElementById("printPreview").innerHTML=`<div style="text-align:center;border-bottom:2px solid #bd914c;padding-bottom:14px"><div style="color:#4a1025;font-size:23px;font-weight:800">मैथिल कुटमैती</div><div style="color:#8b6a35;font-size:12px">॥ विवाह हेतु शुभ परिचय ॥</div></div><table style="width:100%;border-collapse:collapse;margin-top:14px">${rows}</table><p style="text-align:center;color:#8b6a35;margin-top:22px">प्रयास हमर, कुटमैती अहाँक।</p><div class="no-print" style="margin-top:15px"><button class="btn" onclick="window.print()">प्रिंट / PDF सेव करें</button></div>`;document.getElementById("printPreview").scrollIntoView({behavior:"smooth"})});
+document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);const text=`नाम: ${d.get("cname")}\nसंपर्क: ${d.get("ccontact")}\nसंदेश: ${d.get("cmessage")}`;if(navigator.clipboard)navigator.clipboard.writeText(text).then(()=>toast("संदेश कॉपी हुआ; अभी ऑनलाइन नहीं भेजा गया।")).catch(()=>toast("संदेश तैयार हुआ; ऑनलाइन भेजने के लिए बैकएंड चाहिए।"));else toast("संदेश तैयार हुआ; ऑनलाइन भेजने के लिए बैकएंड चाहिए।");e.target.reset()});
+for(let i=18;i<=60;i++){document.getElementById("fMin").insertAdjacentHTML("beforeend",`<option value="${i}">${i}</option>`);document.getElementById("fMax").insertAdjacentHTML("beforeend",`<option value="${i}">${i}</option>`)}
+
+
+// Whole-page language dictionary. Text nodes, placeholders, labels, buttons,
+// navigation, notices and footer are translated from the original Hindi text.
+const translations = {
+mai: {
+"होम":"मुख्य पृष्ठ","वर-वधू खोजें":"वर-वधू ताकू","बायोडाटा भेजें":"बायोडाटा पठाउ","पसंदीदा":"पसंदीदा परिचय","सदस्यता":"सदस्यता","बायोडाटा मेकर":"बायोडाटा बनाउ","हमारे बारे में":"हमर परिचय","संपर्क":"संपर्क करू",
+"मैथिल विवाह परिचय मंच":"मैथिल विवाह परिचय मंच","रिश्तों की शुरुआत,":"सम्बन्धक शुरुआत,","अपने समाज के संग।":"अपन समाजक संग।","मैथिल परिवारों के लिए एक सहज और सम्मानजनक मंच—जहाँ विवाह परिचय, पारिवारिक सहभागिता और परंपरा का सम्मान एक साथ मिले।":"मैथिल परिवार लेल एकटा सहज आ सम्मानजनक मंच—जहाँ विवाह परिचय, परिवारक सहभागिता आ परम्पराक सम्मान एक्के संग भेटय।",
+"उपयुक्त परिचय खोजें":"उपयुक्त परिचय ताकू","बायोडाटा भेजें":"बायोडाटा पठाउ","3 भाषाएँ":"3 भाषा","हिन्दी · मैथिली · English":"हिन्दी · मैथिली · English","सहमति":"सहमति","निजता को प्राथमिकता":"निजताके प्राथमिकता","एक मंच":"एकटा मंच","हमारी सुविधाएँ":"हमर सुविधा","विवाह परिचय का एक व्यवस्थित अनुभव":"विवाह परिचयक व्यवस्थित अनुभव","परिचय से परिवार की सहभागिता तक, हर जरूरी सुविधा एक जगह।":"परिचय सँ परिवारक सहभागिता धरि, सभ जरूरी सुविधा एकहि ठाम।",
+"वर-वधू खोज":"वर-वधू ताक","गोत्र, आयु और वैवाहिक स्थिति के आधार पर उपलब्ध परिचय छाँटें।":"गोत्र, आयु आ वैवाहिक स्थितिक आधार पर उपलब्ध परिचय छाँटू।","प्रोफाइल समीक्षा":"प्रोफाइल समीक्षा","एडमिन समीक्षा और सत्यापन स्थिति दिखाने की व्यवस्था।":"एडमिन समीक्षा आ सत्यापन स्थिति देखबाक व्यवस्था।","PDF बायोडाटा मेकर":"PDF बायोडाटा निर्माता","साफ-सुथरा विवाह परिचय तैयार कर प्रिंट या PDF में सेव करें।":"सुन्दर विवाह परिचय बना प्रिंट अथवा PDF में सुरक्षित करू।","निजता नियंत्रण":"निजता नियंत्रण","फोटो और मोबाइल जैसी निजी जानकारी साझा करने से पहले अनुमति।":"फोटो आ मोबाइल सन निजी जानकारी साझा करबाक पहिने अनुमति।",
+"अपने परिवार का परिचय साझा करें":"अपन परिवारक परिचय साझा करू","सही जानकारी और सहमति के साथ बायोडाटा जमा करें।":"सही जानकारी आ सहमति संग बायोडाटा जमा करू।","बायोडाटा फॉर्म खोलें →":"बायोडाटा फॉर्म खोलू →","आसान प्रक्रिया":"सहज प्रक्रिया","कैसे काम करेगा मंच?":"मंच केना काज करत?","परिचय तैयार करें":"परिचय तैयार करू","अपना या परिवार के सदस्य का बायोडाटा जमा करें।":"अपन अथवा परिवारक सदस्यक बायोडाटा जमा करू।","समीक्षा एवं सत्यापन":"समीक्षा आ सत्यापन","प्रस्तुत विवरण की एडमिन द्वारा जाँच की जाएगी।":"देय विवरणक एडमिन द्वारा जाँच होयत।","रुचि एवं संपर्क":"रुचि आ संपर्क","रुचि अनुरोध और संपर्क साझा करने के लिए सहमति जरूरी होगी।":"रुचि अनुरोध आ संपर्क साझा करबाक लेल सहमति जरूरी।",
+"परिचय निर्देशिका":"परिचय सूची","अपनी प्राथमिकताओं के अनुसार उपलब्ध प्रोफाइल छाँटें।":"अपन पसन्द अनुसार उपलब्ध प्रोफाइल छाँटू।","खोज सुविधा":"खोज सुविधा","गोत्र":"गोत्र","न्यूनतम आयु":"न्यूनतम आयु","अधिकतम आयु":"अधिकतम आयु","वैवाहिक स्थिति":"वैवाहिक स्थिति","खोजें":"ताकू","सभी गोत्र":"सभ गोत्र","कोई भी":"कोनो","सभी":"सभ","अविवाहित":"अविवाहित","विधुर":"विधुर","तलाकशुदा":"तलाकशुदा",
+"अपना परिचय साझा करें":"अपन परिचय साझा करू","अपने या परिवार के सदस्य का विवाह परिचय दर्ज करें।":"अपन अथवा परिवारक सदस्यक विवाह परिचय दर्ज करू।","प्रोफाइल फॉर्म":"प्रोफाइल फॉर्म","परिचय किसका है? *":"परिचय केकर? *","चुनें":"चुनू","पूरा नाम *":"पूरा नाम *","नाम लिखें":"नाम लिखू","जन्म तिथि *":"जन्म तिथि *","वैवाहिक स्थिति *":"वैवाहिक स्थिति *","जाति / समुदाय":"जाति / समुदाय","मूल":"मूल","अधिकार":"अधिकार","शिक्षा":"शिक्षा","पेशा":"पेशा","जिला *":"जिला *","राज्य":"राज्य","पिता / अभिभावक का नाम":"पिता / अभिभावकक नाम","परिवार का परिचय":"परिवारक परिचय","फोटो (वैकल्पिक)":"फोटो (वैकल्पिक)","संपर्क मोबाइल *":"संपर्क मोबाइल *","अन्य जानकारी":"आन जानकारी","बायोडाटा जमा करें":"बायोडाटा जमा करू","फॉर्म साफ करें":"फॉर्म साफ करू",
+"आपकी चुनी हुई प्रोफाइल":"अहाँक चुनल प्रोफाइल","पसंदीदा परिचय":"पसंदीदा परिचय","इस डिवाइस पर पसंद किए गए नमूना परिचय।":"एहि डिवाइस पर पसन्द कयल नमूना परिचय।","अपनी जरूरत के अनुसार जुड़ें":"अपन जरूरत अनुसार जुड़ू","शुरुआत में शुल्क और सदस्यता नियमों की घोषणा बाद में की जाएगी।":"शुरुआत में शुल्क आ सदस्यता नियमक घोषणा बाद में होयत।","शुल्क अभी घोषित नहीं":"शुल्क एखन घोषित नहि","प्रारंभिक सुविधा":"प्रारम्भिक सुविधा","मूल परिचय":"मूल परिचय","निःशुल्क":"निःशुल्क","सार्वजनिक परिचय विवरण देखना":"सार्वजनिक परिचय विवरण देखब","बायोडाटा जमा करने का अनुरोध":"बायोडाटा जमा करबाक अनुरोध","बुनियादी खोज फिल्टर":"बुनियादी खोज फिल्टर","एडमिन समीक्षा":"एडमिन समीक्षा","जानकारी लें":"जानकारी लिअ","आगामी सुविधा":"आगामी सुविधा","परिवार सदस्यता":"परिवार सदस्यता","शीघ्र घोषित":"जल्द घोषित","विशेष सहायता":"विशेष सहायता","जल्द उपलब्ध":"जल्द उपलब्ध",
+"निःशुल्क टूल":"निःशुल्क टूल","विवाह बायोडाटा मेकर":"विवाह बायोडाटा निर्माता","अपना परिचय भरें और प्रिंट / PDF के रूप में सेव करें।":"अपन परिचय भरू आ प्रिंट / PDF रूप में सुरक्षित करू।","नाम *":"नाम *","अन्य विवरण":"आन विवरण","बायोडाटा तैयार करें":"बायोडाटा तैयार करू","रीसेट":"रीसेट","हमारी पहचान":"हमर पहचान","मैथिल समाज के लिए परिचय और सहभागिता का साझा प्रयास।":"मैथिल समाज लेल परिचय आ सहभागिताक साझा प्रयास।","हमारे सिद्धांत":"हमर सिद्धान्त","सम्मान और सहमति":"सम्मान आ सहमति","सही जानकारी और पारदर्शिता":"सही जानकारी आ पारदर्शिता","निजता और सुरक्षित संपर्क":"निजता आ सुरक्षित संपर्क","दहेज-मुक्त विवाह को प्रोत्साहन":"दहेज-मुक्त विवाहके प्रोत्साहन","महत्वपूर्ण सूचना":"महत्वपूर्ण सूचना",
+"हमसे संपर्क करें":"हमरा सभसँ संपर्क करू","संपर्क एवं सहायता":"संपर्क आ सहायता","सुझाव, सहायता या मंच से जुड़ने के लिए संदेश भेजें।":"सुझाव, सहायता अथवा मंचसँ जुड़बाक लेल संदेश पठाउ।","सोशल मीडिया पर जुड़ें":"सोशल मीडिया पर जुड़ू","संदेश लिखें":"संदेश लिखू","आपका नाम":"अहाँक नाम","ईमेल / मोबाइल":"ईमेल / मोबाइल","संदेश":"संदेश","संदेश तैयार करें":"संदेश तैयार करू","त्वरित लिंक":"त्वरित लिंक","हमसे जुड़ें":"हमरा सभसँ जुड़ू","संपर्क करें":"संपर्क करू"
+},
+en: {
+"होम":"Home","वर-वधू खोजें":"Find Matches","बायोडाटा भेजें":"Submit Biodata","पसंदीदा":"Favourites","सदस्यता":"Membership","बायोडाटा मेकर":"Biodata Maker","हमारे बारे में":"About Us","संपर्क":"Contact",
+"मैथिल विवाह परिचय मंच":"Maithil Matrimonial Community","रिश्तों की शुरुआत,":"Where Relationships Begin,","अपने समाज के संग।":"Within Your Community.","मैथिल परिवारों के लिए एक सहज और सम्मानजनक मंच—जहाँ विवाह परिचय, पारिवारिक सहभागिता और परंपरा का सम्मान एक साथ मिले।":"A welcoming and respectful platform for Maithil families to share matrimonial introductions while honouring family participation and tradition.",
+"उपयुक्त परिचय खोजें":"Find a Match","बायोडाटा भेजें":"Submit Biodata","3 भाषाएँ":"3 Languages","हिन्दी · मैथिली · English":"Hindi · Maithili · English","सहमति":"Consent","निजता को प्राथमिकता":"Privacy First","एक मंच":"One Platform","परिवार की सहभागिता":"Family Participation","हमारी सुविधाएँ":"Our Features","विवाह परिचय का एक व्यवस्थित अनुभव":"A Structured Matrimonial Experience","परिचय से परिवार की सहभागिता तक, हर जरूरी सुविधा एक जगह।":"From profile introductions to family participation, essential features in one place.",
+"वर-वधू खोज":"Find Matches","गोत्र, आयु और वैवाहिक स्थिति के आधार पर उपलब्ध परिचय छाँटें।":"Filter available profiles by gotra, age and marital status.","प्रोफाइल समीक्षा":"Profile Review","एडमिन समीक्षा और सत्यापन स्थिति दिखाने की व्यवस्था।":"Admin review and verification status.","PDF बायोडाटा मेकर":"PDF Biodata Maker","साफ-सुथरा विवाह परिचय तैयार कर प्रिंट या PDF में सेव करें।":"Create a clean matrimonial biodata and print or save it as a PDF.","निजता नियंत्रण":"Privacy Controls","फोटो और मोबाइल जैसी निजी जानकारी साझा करने से पहले अनुमति।":"Consent is required before sharing private details such as photos and phone numbers.",
+"अपने परिवार का परिचय साझा करें":"Share Your Family Introduction","सही जानकारी और सहमति के साथ बायोडाटा जमा करें।":"Submit biodata with accurate information and consent.","बायोडाटा फॉर्म खोलें →":"Open Biodata Form →","आसान प्रक्रिया":"Simple Process","कैसे काम करेगा मंच?":"How Does It Work?","परिचय तैयार करें":"Prepare a Profile","अपना या परिवार के सदस्य का बायोडाटा जमा करें।":"Submit your biodata or that of a family member.","समीक्षा एवं सत्यापन":"Review & Verification","प्रस्तुत विवरण की एडमिन द्वारा जाँच की जाएगी।":"Submitted details will be reviewed by the admin.","रुचि एवं संपर्क":"Interest & Contact","रुचि अनुरोध और संपर्क साझा करने के लिए सहमति जरूरी होगी।":"Consent will be required for interest requests and sharing contact details.",
+"परिचय निर्देशिका":"Profile Directory","अपनी प्राथमिकताओं के अनुसार उपलब्ध प्रोफाइल छाँटें।":"Filter available profiles according to your preferences.","खोज सुविधा":"Search","गोत्र":"Gotra","न्यूनतम आयु":"Minimum Age","अधिकतम आयु":"Maximum Age","वैवाहिक स्थिति":"Marital Status","खोजें":"Search","सभी गोत्र":"All Gotras","कोई भी":"Any","सभी":"All","अविवाहित":"Unmarried","विधुर":"Widower","तलाकशुदा":"Divorced",
+"अपना परिचय साझा करें":"Share Your Profile","अपने या परिवार के सदस्य का विवाह परिचय दर्ज करें।":"Enter your matrimonial details or those of a family member.","प्रोफाइल फॉर्म":"Profile Form","परिचय किसका है? *":"Profile For *","चुनें":"Select","पूरा नाम *":"Full Name *","नाम लिखें":"Enter name","जन्म तिथि *":"Date of Birth *","वैवाहिक स्थिति *":"Marital Status *","जाति / समुदाय":"Community","मूल":"Mul","अधिकार":"Adhikar","शिक्षा":"Education","पेशा":"Profession","जिला *":"District *","राज्य":"State","पिता / अभिभावक का नाम":"Father / Guardian Name","परिवार का परिचय":"Family Introduction","फोटो (वैकल्पिक)":"Photo (Optional)","संपर्क मोबाइल *":"Contact Mobile *","अन्य जानकारी":"Additional Information","बायोडाटा जमा करें":"Submit Biodata","फॉर्म साफ करें":"Clear Form",
+"आपकी चुनी हुई प्रोफाइल":"Your Selected Profiles","पसंदीदा परिचय":"Favourites","इस डिवाइस पर पसंद किए गए नमूना परिचय।":"Sample profiles saved on this device.","अपनी जरूरत के अनुसार जुड़ें":"Choose How to Join","शुरुआत में शुल्क और सदस्यता नियमों की घोषणा बाद में की जाएगी।":"Fees and membership terms will be announced later.","शुल्क अभी घोषित नहीं":"Fees Not Announced Yet","प्रारंभिक सुविधा":"Initial Access","मूल परिचय":"Basic Access","निःशुल्क":"Free","सार्वजनिक परिचय विवरण देखना":"View public profile details","बायोडाटा जमा करने का अनुरोध":"Request to submit biodata","बुनियादी खोज फिल्टर":"Basic search filters","एडमिन समीक्षा":"Admin review","जानकारी लें":"Learn More","आगामी सुविधा":"Coming Soon","परिवार सदस्यता":"Family Membership","शीघ्र घोषित":"To Be Announced","विशेष सहायता":"Special Assistance","जल्द उपलब्ध":"Coming Soon",
+"निःशुल्क टूल":"Free Tool","विवाह बायोडाटा मेकर":"Matrimonial Biodata Maker","अपना परिचय भरें और प्रिंट / PDF के रूप में सेव करें।":"Fill in your details and save as print or PDF.","नाम *":"Name *","अन्य विवरण":"Other Details","बायोडाटा तैयार करें":"Create Biodata","रीसेट":"Reset","हमारी पहचान":"Who We Are","मैथिल समाज के लिए परिचय और सहभागिता का साझा प्रयास।":"A shared effort to connect and support the Maithil community.","हमारे सिद्धांत":"Our Principles","सम्मान और सहमति":"Respect and Consent","सही जानकारी और पारदर्शिता":"Accurate Information and Transparency","निजता और सुरक्षित संपर्क":"Privacy and Safe Contact","दहेज-मुक्त विवाह को प्रोत्साहन":"Encouraging Dowry-Free Marriages","महत्वपूर्ण सूचना":"Important Information",
+"हमसे संपर्क करें":"Contact Us","संपर्क एवं सहायता":"Contact & Support","सुझाव, सहायता या मंच से जुड़ने के लिए संदेश भेजें।":"Send us a message for suggestions, support or to join the platform.","सोशल मीडिया पर जुड़ें":"Connect on Social Media","संदेश लिखें":"Write a Message","आपका नाम":"Your Name","ईमेल / मोबाइल":"Email / Mobile","संदेश":"Message","संदेश तैयार करें":"Prepare Message","त्वरित लिंक":"Quick Links","हमसे जुड़ें":"Connect With Us","संपर्क करें":"Contact"
+}
+};
+const originalLanguage = "hi";
+function translateWholePage(lang) {
+  const dict = translations[lang] || {};
+  document.documentElement.lang = lang === "mai" ? "mai" : lang;
+  // Translate all matching text nodes, not only the header and hero.
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(node => {
+    const raw = node.nodeValue;
+    const trimmed = raw.trim();
+    if (!trimmed || !dict[trimmed]) return;
+    node.nodeValue = raw.replace(trimmed, dict[trimmed]);
+  });
+  // Translate common form hints and accessible labels.
+  document.querySelectorAll("[placeholder]").forEach(el => {
+    const v = el.getAttribute("placeholder");
+    if (dict[v]) el.setAttribute("placeholder", dict[v]);
+  });
+  document.querySelectorAll("option").forEach(el => {
+    const v = el.textContent.trim();
+    if (dict[v]) el.textContent = dict[v];
+  });
+  document.querySelectorAll("button[aria-label],input[aria-label],select[aria-label]").forEach(el => {
+    const v = el.getAttribute("aria-label");
+    if (dict[v]) el.setAttribute("aria-label", dict[v]);
+  });
+  if (lang === "en") document.title = "Maithil Kutmaiti | Our effort, your connection.";
+  else document.title = "मैथिल कुटमैती | प्रयास हमर, कुटमैती अहाँक।";
+  localStorage.setItem("mk_language", lang);
+}
+// Keep the Hindi source text as the stable base so switching languages works repeatedly.
+function applyLanguage(lang) {
+  if (!window.__mkHindiSnapshot) {
+    window.__mkHindiSnapshot = new Map();
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) window.__mkHindiSnapshot.set(walker.currentNode, walker.currentNode.nodeValue);
+    document.querySelectorAll("[placeholder]").forEach(el => {
+      if (!el.dataset.hiPlaceholder) el.dataset.hiPlaceholder = el.getAttribute("placeholder");
+    });
+    document.querySelectorAll("option").forEach(el => {
+      if (!el.dataset.hiText) el.dataset.hiText = el.textContent;
+    });
+  }
+  window.__mkHindiSnapshot.forEach((value,node) => { if (node.isConnected) node.nodeValue = value; });
+  document.querySelectorAll("[placeholder]").forEach(el => {
+    if (el.dataset.hiPlaceholder) el.setAttribute("placeholder",el.dataset.hiPlaceholder);
+  });
+  document.querySelectorAll("option").forEach(el => {
+    if (el.dataset.hiText) el.textContent = el.dataset.hiText;
+  });
+  translateWholePage(lang);
+}
+const languageSelect=document.getElementById("languageSelect");
+if(languageSelect){
+  languageSelect.value=localStorage.getItem("mk_language")||"hi";
+  languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
+  applyLanguage(languageSelect.value);
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();renderProfiles();renderFavorites();renderAdmin();
+</script>
+</body>
+</html>
