@@ -136,26 +136,67 @@
 
 <section class="page" id="page-submit">
 <div class="section-head"><div><div class="kicker">अपना परिचय साझा करें</div><h2>बायोडाटा भेजें</h2><p>अपने या परिवार के सदस्य का विवाह परिचय दर्ज करें।</p></div><span class="badge">प्रोफाइल फॉर्म</span></div>
-<div class="panel"><form id="bioForm"><div class="form-grid">
+
+<div class="panel">
+<form id="bioForm">
+<div class="form-grid">
+
 <div class="field"><label>परिचय किसका है? *</label><select required name="gender"><option value="">चुनें</option><option>वर</option><option>वधू</option></select></div>
+
 <div class="field"><label>पूरा नाम *</label><input required name="name" placeholder="नाम लिखें"></div>
+
 <div class="field"><label>जन्म तिथि *</label><input required name="dob" type="date"></div>
+
 <div class="field"><label>वैवाहिक स्थिति *</label><select required name="status"><option value="">चुनें</option><option>अविवाहित</option><option>विधुर</option><option>तलाकशुदा</option></select></div>
-<div class="field"><label>जाति / समुदाय</label><input name="community" value="मैथिल"></div>
+
+<div class="field">
+<label>उपजाति *</label>
+<select required name="community">
+<option value="">चुनें</option>
+<option>ब्राह्मण</option>
+<option>राजपूत</option>
+<option>भूमिहार</option>
+<option>कुर्मी</option>
+<option>कायस्थ</option>
+<option>अन्य</option>
+</select>
+</div>
+
 <div class="field"><label>गोत्र *</label><select required name="gotra"><option value="">चुनें</option><option>भारद्वाज</option><option>काश्यप</option><option>शांडिल्य</option><option>वत्स</option><option>गौतम</option><option>सवर्ण</option><option>पराशर</option><option>गार्ग</option><option>कौशिक</option><option>उपमन्यु</option><option>अन्य</option></select></div>
+
 <div class="field"><label>मूल</label><input name="mul" placeholder="मूल"></div>
+
 <div class="field"><label>अधिकार</label><input name="adhikar" placeholder="अधिकार"></div>
+
 <div class="field"><label>शिक्षा</label><input name="education" placeholder="शैक्षणिक योग्यता"></div>
+
 <div class="field"><label>पेशा</label><input name="profession" placeholder="कार्य / व्यवसाय"></div>
+
 <div class="field"><label>जिला *</label><input required name="district" placeholder="जिला"></div>
+
 <div class="field"><label>राज्य</label><input name="state" value="बिहार"></div>
+
 <div class="field"><label>पिता / अभिभावक का नाम</label><input name="guardian" placeholder="अभिभावक का नाम"></div>
+
 <div class="field"><label>परिवार का परिचय</label><input name="family" placeholder="संक्षिप्त विवरण"></div>
+
 <div class="field"><label>फोटो (वैकल्पिक)</label><input name="photo" type="file" accept="image/*"><div class="hint">ऑनलाइन फोटो स्टोरेज बैकएंड कनेक्शन के बाद सक्रिय होगा।</div></div>
+
 <div class="field"><label>संपर्क मोबाइल *</label><input required name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर"><div class="hint">डेमो में यह नंबर ऑनलाइन सेव नहीं होता।</div></div>
+
 <div class="field full"><label>अन्य जानकारी</label><textarea name="notes" placeholder="अन्य आवश्यक जानकारी"></textarea></div>
+
 <div class="field full"><label><input type="checkbox" required style="width:auto"> मैं पुष्टि करता/करती हूँ कि जानकारी सही है और संबंधित व्यक्ति/परिवार की सहमति से जमा की जा रही है।</label></div>
-</div><div class="form-actions"><button class="btn" type="submit">बायोडाटा जमा करें</button><button class="btn outline" type="reset">फॉर्म साफ करें</button></div></form></div>
+
+</div>
+
+<div class="form-actions">
+<button class="btn" type="submit">बायोडाटा जमा करें</button>
+<button class="btn outline" type="reset">फॉर्म साफ करें</button>
+</div>
+</form>
+</div>
+
 <div class="notice">अभी यह फॉर्म इसी ब्राउज़र में डेमो के रूप में काम करता है। सबमिशन ऑनलाइन डेटाबेस या एडमिन तक नहीं जाता; Supabase जोड़ने पर वास्तविक जमा सुविधा बनेगी।</div>
 </section>
 
