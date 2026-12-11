@@ -62,16 +62,76 @@
 </section>
 
 <section class="page" id="page-search">
-<div class="section-head"><div><div class="kicker">परिचय निर्देशिका</div><h2>वर-वधू खोजें</h2><p>अपनी प्राथमिकताओं के अनुसार उपलब्ध प्रोफाइल छाँटें।</p></div><span class="badge">खोज सुविधा</span></div>
-<div class="filterbar">
-<div class="field"><label>गोत्र</label><select id="fGotra"><option value="">सभी गोत्र</option><option>भारद्वाज</option><option>काश्यप</option><option>शांडिल्य</option><option>वत्स</option><option>गौतम</option><option>सवर्ण</option><option>पराशर</option><option>गार्ग</option><option>कौशिक</option><option>उपमन्यु</option><option>अन्य</option></select></div>
-<div class="field"><label>न्यूनतम आयु</label><select id="fMin"><option value="">कोई भी</option></select></div>
-<div class="field"><label>अधिकतम आयु</label><select id="fMax"><option value="">कोई भी</option></select></div>
-<div class="field"><label>वैवाहिक स्थिति</label><select id="fStatus"><option value="">सभी</option><option>अविवाहित</option><option>विधुर</option><option>तलाकशुदा</option></select></div>
-<button class="btn" onclick="filterProfiles()">खोजें</button>
-</div>
-<div class="notice">नीचे दिए गए नमूना कार्ड केवल डिजाइन पूर्वावलोकन हैं, वास्तविक सदस्य प्रोफाइल नहीं।</div>
-<div class="profile-grid" id="profileGrid"></div>
+  <div class="section-head">
+    <div>
+      <div class="kicker">परिचय निर्देशिका</div>
+      <h2>वर-वधू खोजें</h2>
+      <p>अपनी प्राथमिकताओं के अनुसार उपलब्ध प्रोफाइल छाँटें।</p>
+    </div>
+    <span class="badge">खोज सुविधा</span>
+  </div>
+
+  <div class="filterbar">
+
+    <div class="field">
+      <label>वर-वधू चुनें</label>
+      <select id="fGender">
+        <option value="">वर या वधू</option>
+        <option value="वर">वर (Groom)</option>
+        <option value="वधू">वधू (Bride)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>गोत्र</label>
+      <select id="fGotra">
+        <option value="">सभी गोत्र</option>
+        <option>भारद्वाज</option>
+        <option>काश्यप</option>
+        <option>शांडिल्य</option>
+        <option>वत्स</option>
+        <option>गौतम</option>
+        <option>सवर्ण</option>
+        <option>पराशर</option>
+        <option>गार्ग</option>
+        <option>कौशिक</option>
+        <option>उपमन्यु</option>
+        <option>अन्य</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>न्यूनतम आयु</label>
+      <select id="fMin">
+        <option value="">कोई भी</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>अधिकतम आयु</label>
+      <select id="fMax">
+        <option value="">कोई भी</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>वैवाहिक स्थिति</label>
+      <select id="fStatus">
+        <option value="">सभी</option>
+        <option>अविवाहित</option>
+        <option>विधुर</option>
+        <option>तलाकशुदा</option>
+      </select>
+    </div>
+
+    <button class="btn" onclick="filterProfiles()">खोजें</button>
+  </div>
+
+  <div class="notice">
+    नीचे दिए गए नमूना कार्ड केवल डिजाइन पूर्वावलोकन हैं, वास्तविक सदस्य प्रोफाइल नहीं।
+  </div>
+
+  <div class="profile-grid" id="profileGrid"></div>
 </section>
 
 <section class="page" id="page-submit">
