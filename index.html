@@ -335,20 +335,106 @@ Premium प्लान की राशि और प्रोफाइल अ�
 Premium प्लान की राशि और प्रोफाइल अनलॉक की सुविधा सदस्यता सत्यापन के बाद लागू होगी। अभी WhatsApp पर जानकारी प्राप्त करें। ऑनलाइन भुगतान और वास्तविक प्रोफाइल अनलॉक सुविधा Backend जुड़ने के बाद सक्रिय होगी।
 </div>
 
-</section>
 <section class="page" id="page-maker">
-<div class="section-head"><div><div class="kicker">निःशुल्क टूल</div><h2>विवाह बायोडाटा मेकर</h2><p>अपना परिचय भरें और प्रिंट / PDF के रूप में सेव करें।</p></div><span class="badge">PDF / Print</span></div>
-<div class="panel"><form id="makerForm"><div class="form-grid">
-<div class="field"><label>नाम *</label><input name="mname" required placeholder="पूरा नाम"></div><div class="field"><label>परिचय</label><select name="mgender"><option>वर</option><option>वधू</option></select></div>
-<div class="field"><label>जन्म तिथि</label><input name="mdob" type="date"></div><div class="field"><label>गोत्र</label><input name="mgotra"></div>
-<div class="field"><label>मूल</label><input name="mmul"></div><div class="field"><label>अधिकार</label><input name="madhikar"></div>
-<div class="field"><label>शिक्षा</label><input name="medu"></div><div class="field"><label>पेशा</label><input name="mjob"></div>
-<div class="field"><label>जिला</label><input name="mdistrict"></div><div class="field"><label>परिवार</label><input name="mfamily"></div>
-<div class="field full"><label>अन्य विवरण</label><textarea name="mother"></textarea></div>
-</div><div class="form-actions no-print"><button class="btn" type="submit">बायोडाटा तैयार करें</button><button class="btn outline" type="reset">रीसेट</button></div></form></div>
-<div class="panel" id="printPreview" style="display:none;margin-top:18px"></div>
-</section>
 
+  <div class="section-head">
+    <div>
+      <div class="kicker">निःशुल्क टूल</div>
+      <h2>विवाह बायोडाटा मेकर</h2>
+      <p>अपना परिचय भरें और प्रिंट / PDF के रूप में सेव करें।</p>
+    </div>
+    <span class="badge">PDF / Print</span>
+  </div>
+
+  <div class="panel">
+    <form id="makerForm">
+
+      <div class="form-grid">
+
+        <div class="field">
+          <label>नाम *</label>
+          <input name="mname" required placeholder="पूरा नाम">
+        </div>
+
+        <div class="field">
+          <label>परिचय</label>
+          <select name="mgender">
+            <option>वर</option>
+            <option>वधू</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>जन्म तिथि</label>
+          <input name="mdob" type="date">
+        </div>
+
+        <div class="field">
+          <label>गोत्र</label>
+          <select name="mgotra">
+            <option value="">गोत्र चुनें</option>
+            <option value="भारद्वाज">भारद्वाज</option>
+            <option value="काश्यप">काश्यप</option>
+            <option value="शांडिल्य">शांडिल्य</option>
+            <option value="वत्स">वत्स</option>
+            <option value="गौतम">गौतम</option>
+            <option value="सवर्ण">सवर्ण</option>
+            <option value="पराशर">पराशर</option>
+            <option value="गार्ग">गार्ग</option>
+            <option value="कौशिक">कौशिक</option>
+            <option value="उपमन्यु">उपमन्यु</option>
+            <option value="अन्य">अन्य</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>मूल</label>
+          <input name="mmul">
+        </div>
+
+        <div class="field">
+          <label>अधिकार</label>
+          <input name="madhikar">
+        </div>
+
+        <div class="field">
+          <label>शिक्षा</label>
+          <input name="medu">
+        </div>
+
+        <div class="field">
+          <label>पेशा</label>
+          <input name="mjob">
+        </div>
+
+        <div class="field">
+          <label>जिला</label>
+          <input name="mdistrict">
+        </div>
+
+        <div class="field">
+          <label>परिवार</label>
+          <input name="mfamily">
+        </div>
+
+        <div class="field full">
+          <label>अन्य विवरण</label>
+          <textarea name="mother"></textarea>
+        </div>
+
+      </div>
+
+      <div class="form-actions no-print">
+        <button class="btn" type="submit">बायोडाटा तैयार करें</button>
+        <button class="btn outline" type="reset">रीसेट</button>
+      </div>
+
+    </form>
+  </div>
+
+  <div class="panel" id="printPreview" style="display:none;margin-top:18px"></div>
+
+</section>
 <section class="page" id="page-about">
 <div class="section-head"><div><div class="kicker">हमारी पहचान</div><h2>हमारे बारे में</h2><p>मैथिल समाज के लिए परिचय और सहभागिता का साझा प्रयास।</p></div></div>
 <div class="panel"><h2 style="color:var(--wine);font-family:Georgia,serif">मैथिल कुटमैती</h2><h3 style="color:var(--gold)">प्रयास हमर, कुटमैती अहाँक।</h3><p>मैथिल कुटमैती का उद्देश्य मैथिल परिवारों को विवाह योग्य वर-वधू के परिचय के लिए एक व्यवस्थित डिजिटल मंच उपलब्ध कराना है। हमारा प्रयास है कि परिचय प्रक्रिया सरल, सम्मानजनक और पारदर्शी हो तथा हर व्यक्ति की निजता और सहमति का ध्यान रखा जाए।</p><p>यह मंच पारंपरिक पारिवारिक जानकारी—जैसे गोत्र, मूल और अधिकार—के साथ आधुनिक डिजिटल सुविधाओं को जोड़ने की दिशा में बनाया जा रहा है। इन जानकारियों का उपयोग परिवार स्वयं जाँच-पड़ताल और परामर्श के साथ करें।</p></div>
